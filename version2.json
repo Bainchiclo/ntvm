@@ -1,7 +1,7 @@
 {
-  "versionName": "1.58.0",
-  "versionCode": 58,
-  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.58.0/app-release.apk",
+  "versionName": "1.51.0",
+  "versionCode": 51,
+  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.51.0/app-release.apk",
   "changelog": "Fixed Sports [S4] playback issues\n\nAdded Comics section\n\nAdded X Drama TV (Adult Only)\n\nReminder: For Sports [S4] and [S7], if the main source is not working, you can switch to other available channels directly from the player. Simply press UP on your Android TV or Google TV remote to access and select an alternative channel.",
   "mandatory": false
 }
