@@ -1,7 +1,7 @@
 {
-  "versionName": "1.66.0",
-  "versionCode": 66,
-  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.66.0/app-release.apk",
-  "changelog": "Fixed GMA Life TV playback issues\n\nFixed GMA News TV playback issues\n\nFixed GMA Pinoy TV playback issues",
+  "versionName": "1.70.0",
+  "versionCode": 70,
+  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.70.0/app-release.apk",
+  "changelog": "Added ANIME TV [A2] with voe.sx as a new streaming source\n\nFixed ADULT TV [A2] HTTP 404 Error",
   "mandatory": false
 }
