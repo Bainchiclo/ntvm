@@ -1,7 +1,7 @@
 {
-  "versionName": "1.73.0",
-  "versionCode": 73,
-  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.73.0/app-release.apk",
-  "changelog": "Added Asian TV Alternative Source\n\nFixed Anime TV [A2] Clear History\n\nFixed Asian TV Clear History",
+  "versionName": "1.75.0",
+  "versionCode": 75,
+  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.75.0/app-release.apk",
+  "changelog": "Added XDRAMA [X2]\n\nAdded ADULT TV [A3] with Faster Stream Loading",
   "mandatory": false
 }
