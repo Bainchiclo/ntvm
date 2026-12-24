@@ -1,7 +1,7 @@
 {
-  "versionName": "1.75.0",
-  "versionCode": 75,
-  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.75.0/app-release.apk",
-  "changelog": "Added XDRAMA [X2]\n\nAdded ADULT TV [A3] with Faster Stream Loading",
+  "versionName": "1.80.0",
+  "versionCode": 80,
+  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.80.0/app-release.apk",
+  "changelog": "Updated Sports [S1] - Selected SD as the Default Source\n\nSports [S7] - Opening Several Games Within a Short Period Can Trigger a Temporary Restriction\n\nAdded Sports [S8]",
   "mandatory": false
 }
