@@ -1,7 +1,7 @@
 {
-  "versionName": "1.81.0",
-  "versionCode": 81,
-  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.81.0/app-release.apk",
-  "changelog": "Fixed Sports [S5]\n\nAdded Release Dates and Episode Descriptions\n\nDisabled the Play Button for Upcoming Episodes and Movies",
+  "versionName": "1.84.0",
+  "versionCode": 84,
+  "apkUrl": "https://github.com/Bainchiclo/ntvm/releases/download/1.84.0/app-release.apk",
+  "changelog": "Added Karaoke - Songs can be played offline after downloading all required files, including the song files and soundfont. Make sure to allow storage access and have enough available space to download the songs and soundfont.\n\nAdded QR Code - Scan the QR code to download the Karaoke Songbook PDF.",
   "mandatory": false
 }
